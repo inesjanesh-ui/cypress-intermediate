@@ -1,0 +1,39 @@
+{
+  "name": "ines-janesh-intermediate-cypress",
+  "version": "1.0.0",
+  "description": "Cypress E2E testing project for GlobalSQA Banking Project with TypeScript and GraphQL support",
+  "main": "index.js",
+  "scripts": {
+    "server:start": "cd \"app 2\" && npm start",
+    "server:compile": "cd \"app 2\" && npm run compile",
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "cypress:run:headed": "cypress run --headed",
+    "wait-for-server": "node scripts/wait-for-server.js",
+    "test": "cypress run",
+    "test:headed": "cypress run --headed",
+    "test:open": "cypress open",
+    "test:with-server": "start-server-and-test server:start tcp:localhost:3000 cypress:run"
+  },
+  "keywords": [
+    "cypress",
+    "e2e",
+    "testing",
+    "typescript",
+    "graphql"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "cypress": "^13.7.0",
+    "start-server-and-test": "^2.0.3",
+    "typescript": "^5.5.4",
+    "wait-on": "^9.0.3"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "graphql": "^16.8.1",
+    "graphql-request": "^6.1.0"
+  }
+}

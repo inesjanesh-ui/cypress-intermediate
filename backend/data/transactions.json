@@ -1,0 +1,22 @@
+{
+  "1": {
+    "1001": [
+      {
+        "date": "2024-10-13T11:26:45.835Z",
+        "amount": 120,
+        "deposit": true,
+        "withdrawl": false,
+        "success": true,
+        "type": "Credit"
+      },
+      {
+        "date": "2024-10-13T11:27:12.022Z",
+        "amount": 20,
+        "deposit": false,
+        "withdrawl": true,
+        "success": true,
+        "type": "Debit"
+      }
+    ]
+  }
+}

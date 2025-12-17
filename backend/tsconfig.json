@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "ES6",
+    "module": "commonjs",
+    "strict": true,
+    "esModuleInterop": true, // Enables proper import/export compatibility
+    "resolveJsonModule": true, // Allows importing JSON modules
+    "outDir": "./dist", // Specify your output directory
+    "rootDir": "./src" // Specify your root directory
+  },
+  "include": ["src/**/*"]
+}
